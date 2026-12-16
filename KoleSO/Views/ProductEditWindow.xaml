@@ -1,0 +1,60 @@
+﻿<Window x:Class="KoleSO.ProductEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование товара" Height="600" Width="450"
+        WindowStartupLocation="CenterOwner" FontFamily="Calibri" Background="#FFFFFF">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="Название:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="NameBox" Grid.Row="0" Grid.Column="1" Margin="0,5" Height="25" VerticalContentAlignment="Center"/>
+
+        <TextBlock Text="Категория:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <ComboBox x:Name="CategoryCombo" Grid.Row="1" Grid.Column="1" Margin="0,5" Height="25" DisplayMemberPath="Name" SelectedValuePath="CategoryID"/>
+
+        <TextBlock Text="Бренд:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <ComboBox x:Name="BrandCombo" Grid.Row="2" Grid.Column="1" Margin="0,5" Height="25" DisplayMemberPath="Name" SelectedValuePath="BrandID"/>
+
+        <TextBlock Text="Цена (₽):" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="PriceBox" Grid.Row="3" Grid.Column="1" Margin="0,5" Height="25" VerticalContentAlignment="Center"/>
+
+        <TextBlock Text="Остаток:" Grid.Row="4" Grid.Column="0" VerticalAlignment="Center" Margin="0,5"/>
+        <TextBox x:Name="StockBox" Grid.Row="4" Grid.Column="1" Margin="0,5" Height="25" VerticalContentAlignment="Center"/>
+
+        <!-- НОВОЕ ПОЛЕ ОПИСАНИЯ -->
+        <TextBlock Text="Описание:" Grid.Row="5" Grid.Column="0" VerticalAlignment="Top" Margin="0,10,0,5"/>
+        <TextBox x:Name="DescriptionBox" Grid.Row="5" Grid.Column="1" Margin="0,10,0,5" Height="60" 
+                 TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"/>
+
+        <!-- Кнопка выбора фото -->
+        <TextBlock Text="Фото:" Grid.Row="6" Grid.Column="0" VerticalAlignment="Center" Margin="0,10,0,5"/>
+        <Button Grid.Row="6" Grid.Column="1" Content="Выбрать фото" Height="30" HorizontalAlignment="Left" Width="120" 
+                Click="SelectImage_Click" Background="#70B2AF" Foreground="White" BorderThickness="0" Margin="0,10,0,5"/>
+
+        <!-- Большая картинка под кнопкой -->
+        <Border Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="2" BorderBrush="#CCCCCC" BorderThickness="1" 
+                Height="180" Margin="0,5,0,15" Background="#F9F9F9">
+            <Image x:Name="PreviewImage" Stretch="Uniform" Margin="5"/>
+        </Border>
+
+        <!-- Кнопки Сохранить / Отмена -->
+        <StackPanel Grid.Row="8" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,10,0,0">
+            <Button Content="Сохранить" Width="100" Height="35" Click="Save_Click" Margin="0,0,10,0" Background="#70B2AF" Foreground="White" BorderThickness="0" FontWeight="Bold"/>
+            <Button Content="Отмена" Width="100" Height="35" Click="Cancel_Click" BorderBrush="#CCCCCC"/>
+        </StackPanel>
+    </Grid>
+</Window>

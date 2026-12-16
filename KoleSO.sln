@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.3.32819.101
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KoleSO", "KoleSO\KoleSO.csproj", "{57F3E9BB-AA47-4E91-8076-F9332CFDE78A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KoleSO.Tests", "KoleSO.Tests\KoleSO.Tests.csproj", "{6910CBB6-03CF-4DF5-AC2D-10629C57C8C9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{57F3E9BB-AA47-4E91-8076-F9332CFDE78A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{57F3E9BB-AA47-4E91-8076-F9332CFDE78A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{57F3E9BB-AA47-4E91-8076-F9332CFDE78A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{57F3E9BB-AA47-4E91-8076-F9332CFDE78A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6910CBB6-03CF-4DF5-AC2D-10629C57C8C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6910CBB6-03CF-4DF5-AC2D-10629C57C8C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6910CBB6-03CF-4DF5-AC2D-10629C57C8C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6910CBB6-03CF-4DF5-AC2D-10629C57C8C9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4649062D-122B-4861-B404-F424FE38E42F}
+	EndGlobalSection
+EndGlobal
